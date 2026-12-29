@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>TKA Matematika SMP 2027 — Panduan Materi & 30 Soal | QuincyTKA</title>
+  <style>
+    :root {
+      --bg: #0f1218;
+      --card: #171c26;
+      --card-2: #12161f;
+      --text: #eef2f7;
+      --muted: #9aa7b8;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+      --bad: #ef4444;
+      --warn: #f59e0b;
+      --border: #2a3344;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 20px 14px 72px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .hero, .card, .materi-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 0 0 8px; font-size: 19px; }
+    .muted { color: var(--muted); font-size: 14px; margin: 0; }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tab, .chip, .btn-ghost, .btn-mini, .opt {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      font-family: inherit;
+    }
+    .tab, .chip, .btn-ghost, .btn-mini {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 13px;
+      font-size: 13px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .tab.active, .chip.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent);
+      color: #bae6fd;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .stat {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .stat .k { font-size: 12px; color: var(--muted); }
+    .stat .v { font-size: 20px; font-weight: 800; margin-top: 2px; }
+
+    .playbook {
+      background: rgba(56, 189, 248, 0.07);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0 16px;
+    }
+    .playbook h3 { margin: 0 0 6px; font-size: 15px; color: #7dd3fc; }
+    .playbook ol { margin: 6px 0 0; padding-left: 20px; font-size: 14px; }
+    .playbook li { margin-bottom: 4px; }
+
+    .materi-stack { display: grid; gap: 14px; }
+    .m-block {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .m-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .m-head h3 { margin: 0; font-size: 17px; color: var(--accent); }
+    .m-body { font-size: 14.5px; color: var(--text); }
+    .m-body p { margin: 0 0 10px; }
+    .m-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      margin: 10px 0 12px;
+    }
+    .m-sub {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 13.5px;
+    }
+    .m-sub b { color: #e2e8f0; display: block; margin-bottom: 5px; }
+    .m-sub ul { margin: 0; padding-left: 18px; color: var(--muted); }
+    .m-sub li { margin-bottom: 4px; }
+    .trap {
+      border-left: 3px solid var(--warn);
+      background: rgba(245, 158, 11, 0.08);
+      padding: 10px 12px;
+      border-radius: 0 10px 10px 0;
+      font-size: 13.5px;
+      color: #fde68a;
+      margin-bottom: 10px;
+    }
+    .example-box {
+      background: #0c1017;
+      border: 1px solid #253044;
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 14px;
+    }
+    .example-box .ex-q { font-weight: 700; color: #f8fafc; margin-bottom: 8px; }
+    .example-box ol { margin: 6px 0 8px; padding-left: 20px; color: var(--muted); }
+    .example-box li { margin-bottom: 4px; }
+    .example-box .ex-ans { color: #86efac; font-weight: 700; font-size: 13.5px; }
+    .ex-toggle.hidden { display: none; }
+
+    .q-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .topic-tag {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
+    }
+    .q-title { font-weight: 650; margin: 0 0 12px; font-size: 15.5px; }
+    .opts { display: grid; gap: 8px; }
+    .opt {
+      display: flex;
+      width: 100%;
+      text-align: left;
+      color: var(--text);
+      gap: 10px;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      cursor: pointer;
+      font-size: 14.5px;
+      line-height: 1.45;
+    }
+    .opt:hover { border-color: var(--accent); }
+    .opt.picked-ok { border-color: var(--ok); background: rgba(34, 197, 94, 0.12); color: #dcfce7; }
+    .opt.picked-bad { border-color: var(--bad); background: rgba(239, 68, 68, 0.12); color: #fee2e2; }
+    .explain {
+      margin-top: 12px;
+      padding: 13px 15px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      font-size: 14px;
+      display: none;
+    }
+    .explain.show { display: block; }
+    .explain .head { margin-bottom: 8px; }
+    .explain ol { margin: 6px 0 8px; padding-left: 20px; color: var(--text); }
+    .explain li { margin-bottom: 4px; }
+    .explain .materi-note {
+      margin-top: 8px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      background: rgba(245, 158, 11, 0.09);
+      border-left: 3px solid var(--warn);
+      color: #fde68a;
+      font-size: 13px;
+    }
+    .ok { color: var(--ok); font-weight: 700; }
+    .bad { color: var(--bad); font-weight: 700; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .wa-btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--ok);
+      color: #07130b;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="accessGate" class="card" style="max-width:520px;margin:40px auto;">
+      <div class="badge">AKSES PEMBELI • MTK</div>
+      <h2 style="margin:0 0 6px;">Masukkan Kode Akses TKA Matematika</h2>
+      <p class="muted">Pakai kode unik yang dikirim setelah konfirmasi pembayaran. Kendala akses: WA 0859-2036-2295.</p>
+      <div style="display:flex;gap:8px;margin-top:14px;">
+        <input id="codeInput" type="text" placeholder="Contoh: MTK-8F2K9A" autocomplete="off"
+          style="flex:1;padding:11px 12px;border-radius:10px;border:1px solid var(--border);background:var(--card-2);color:var(--text);font-size:15px;text-transform:uppercase;" />
+        <button id="unlockBtn" class="tab active" type="button">Masuk</button>
+      </div>
+      <p id="gateErr" class="bad" style="margin:8px 0 0;font-size:13px;display:none;"></p>
+    </div>
+
+    <div class="hero" style="display:none;">
+      <div class="badge">TKA MATEMATIKA SMP 2027 • PANDUAN MENDALAM + 30 SOAL</div>
+      <h1>Belajar Materi & Try-Out TKA Matematika SMP</h1>
+      <p class="muted">Penjelasan konsep yang dibedah pelan-pelan, langkah kerja per tipe soal, contoh soal berlangkah, dan 30 soal dengan pembahasan berurut saat salah.</p>
+
+      <div class="stats">
+        <div class="stat"><div class="k">Terjawab</div><div class="v" id="statAnswered">0 / 30</div></div>
+        <div class="stat"><div class="k">Benar</div><div class="v" id="statCorrect">0</div></div>
+        <div class="stat"><div class="k">Skor Sementara</div><div class="v" id="statScore">0%</div></div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-view="all" type="button">Materi + 30 Soal</button>
+        <button class="tab" data-view="materi" type="button">Fokus Materi</button>
+        <button class="tab" data-view="soal" type="button">Fokus 30 Soal</button>
+        <button class="btn-ghost" id="resetBtn" type="button">Reset Progres</button>
+      </div>
+    </div>
+
+    <section id="materiSection" class="materi-box" style="display:none;">
+      <div class="m-head">
+        <div>
+          <h2>Bedah Materi TKA Matematika SMP</h2>
+          <p class="muted">Di TKA, soal jarang cuma nanya "berapa hasil 2+2". Biasanya dibungkus cerita, lalu menguji apakah kamu paham hubungan antar-angka.</p>
+        </div>
+        <button class="btn-mini" id="toggleAllExBtn" type="button">Sembunyikan/Buka Contoh</button>
+      </div>
+
+      <div class="playbook">
+        <h3>Aturan Main 4 Langkah Pas Ketemu Soal TKA</h3>
+        <ol>
+          <li><b>Bedah kalimat tanya dulu:</b> baca kalimat terakhir (apa yang diminta: selisih, total, tambahan, atau satuan liter/km).</li>
+          <li><b>Samakan bahasa & satuan:</b> ubah cm ke m/dm, menit ke jam, persen ke desimal, lalu tulis apa yang diketahui dan ditanya.</li>
+          <li><b>Pilih model hitungnya:</b> tentukan apakah ini perbandingan senilai, berbalik nilai, persamaan linear, luas/volume, atau peluang.</li>
+          <li><b>Cek akal sehat:</b> kalau diskon kok harga naik, atau peluang kok lebih dari 1, berarti ada tanda/operasi yang kebalik.</li>
+        </ol>
+      </div>
+
+      <div class="materi-stack">
+        <div class="m-block">
+          <div class="m-head">
+            <h3>1. Bilangan, Pangkat, Rasio & Aritmetika Sosial</h3>
+            <span class="topic-tag">Bobot tinggi di soal cerita</span>
+          </div>
+          <div class="m-body">
+            <p>Inti bab ini adalah mengatur urutan operasi dan membaca perubahan jumlah. Banyak siswa salah bukan karena nggak bisa hitung, tapi karena mengeksekusi dari kiri ke kanan tanpa peduli tanda kurung, kali/bagi, atau tanda minus.</p>
+            <div class="m-cols">
+              <div class="m-sub">
+                <b>Step-by-step ngerjain</b>
+                <ul>
+                  <li>Tandai blok perkalian/pembagian dulu sebelum menambah/mengurang.</li>
+                  <li>Untuk pecahan beda penyebut, samakan penyebut (KPK) di awal.</li>
+                  <li>Untuk perbandingan: cek arahnya. <i>Senilai</i> = naik bareng; <i>berbalik nilai</i> = makin banyak pekerja, makin sedikit hari.</li>
+                </ul>
+              </div>
+              <div class="m-sub">
+                <b>Rumus & bentuk wajib ingat</b>
+                <ul>
+                  <li>Skala = Jarak peta : Jarak asli.</li>
+                  <li>Harga bayar = Harga awal × (1 - diskon%).</li>
+                  <li>Eksponen: a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup>, a<sup>m</sup> : a<sup>n</sup> = a<sup>m-n</sup>.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="trap"><b>Jebakan umum:</b> Soal nanya <i>"berapa pekerja tambahan"</i>, tapi kamu jawab total pekerja (misal 16, padahal awalnya sudah ada 8, jadi tambahannya 8).</div>
+            <div class="example-box ex-toggle">
+              <div class="ex-q">Contoh Soal: Proyek selesai 12 hari oleh 8 pekerja. Kalau mau beres dalam 6 hari, berapa tambahan pekerjanya?</div>
+              <ol>
+                <li>Cek jenis perbandingan: waktu turun dari 12 ke 6 hari → butuh lebih banyak pekerja (berbalik nilai).</li>
+                <li>Pasangkan perkalian tetap: 12 × 8 = 6 × p → 96 = 6p → p = 16 pekerja total.</li>
+                <li>Kurangi dengan pekerja awal: 16 - 8 = 8 orang.</li>
+              </ol>
+              <div class="ex-ans">Jawaban: 8 pekerja tambahan.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m-block">
+          <div class="m-head">
+            <h3>2. Aljabar, SPLDV, Pertidaksamaan & Fungsi</h3>
+            <span class="topic-tag">Kunci pemodelan</span>
+          </div>
+          <div class="m-body">
+            <p>Huruf seperti <i>x</i> dan <i>y</i> cuma label untuk nilai yang belum diketahui. Anggap aljabar sebagai penerjemah: kalimat di soal diubah jadi persamaan, lalu dipecah pelan-pelan sampai ketemu nilai yang dicari.</p>
+            <div class="m-cols">
+              <div class="m-sub">
+                <b>Step-by-step ngerjain</b>
+                <ul>
+                  <li>Buka tanda kurung dengan mengalikan ke tiap suku di dalamnya.</li>
+                  <li>Kelompokkan suku sejenis (<i>x</i> dengan <i>x</i>, angka dengan angka).</li>
+                  <li>Di SPLDV, pilih eliminasi kalau koefisien gampang disamakan, atau substitusi kalau salah satu variabel sudah berdiri sendiri.</li>
+                </ul>
+              </div>
+              <div class="m-sub">
+                <b>Rumus & bentuk wajib ingat</b>
+                <ul>
+                  <li>Gradien m = (y₂ - y₁) / (x₂ - x₁).</li>
+                  <li>Fungsi linear: f(x) = ax + b.</li>
+                  <li>Pemfaktoran: x² - (p+q)x + pq = (x - p)(x - q).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="trap"><b>Jebakan umum:</b> Minus di depan kurung, misalnya <code>-(x - 5)</code> jadi <code>-x + 5</code>, bukan <code>-x - 5</code>. Dan di pertidaksamaan, membagi dengan bilangan negatif membalik arah tanda.</div>
+            <div class="example-box ex-toggle">
+              <div class="ex-q">Contoh Soal: Sederhanakan 3(2x - 4) - 2(x - 5).</div>
+              <ol>
+                <li>Kalikan kurung pertama: 3 × 2x - 3 × 4 = 6x - 12.</li>
+                <li>Kalikan kurung kedua (hati-hati minus): -2 × x + (-2)(-5) = -2x + 10.</li>
+                <li>Gabungkan suku sejenis: (6x - 2x) + (-12 + 10) = 4x - 2.</li>
+              </ol>
+              <div class="ex-ans">Jawaban: 4x - 2.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m-block">
+          <div class="m-head">
+            <h3>3. Geometri, Pythagoras, Kesebangunan & Pengukuran</h3>
+            <span class="topic-tag">Cek satuan dulu</span>
+          </div>
+          <div class="m-body">
+            <p>Di geometri, kesalahan paling sering terjadi karena langsung masukin angka tanpa cek apakah itu jari-jari atau diameter, dan tanpa menyamakan satuan panjang/volume.</p>
+            <div class="m-cols">
+              <div class="m-sub">
+                <b>Step-by-step ngerjain</b>
+                <ul>
+                  <li>Sketsa kasar bangunnya (kalau perlu) lalu tandai sisi yang diketahui.</li>
+                  <li>Pastikan satuan sama: 1 liter = 1 dm³ = 1.000 cm³.</li>
+                  <li>Bedakan <b>keliling</b> (pinggir luar), <b>luas</b> (permukaan 2D), dan <b>volume</b> (isi ruang 3D).</li>
+                </ul>
+              </div>
+              <div class="m-sub">
+                <b>Rumus & bentuk wajib ingat</b>
+                <ul>
+                  <li>Pythagoras: c² = a² + b² (c selalu sisi miring terpanjang).</li>
+                  <li>Trapesium: L = ½ × (a + b) × t.</li>
+                  <li>Tabung: V = πr²t; Kubus: Lp = 6s².</li>
+                </ul>
+              </div>
+            </div>
+            <div class="trap"><b>Jebakan umum:</b> Soal kasih diameter 28 cm, tapi rumus luas lingkaran pakai jari-jari (r = 14 cm).</div>
+            <div class="example-box ex-toggle">
+              <div class="ex-q">Contoh Soal: Balok berukuran 20 cm × 15 cm × 12 cm. Berapa volumenya dalam liter?</div>
+              <ol>
+                <li>Hitung volume dalam cm³: 20 × 15 × 12 = 3.600 cm³.</li>
+                <li>Ubah ke dm³ (karena 1 dm³ = 1 liter): 3.600 : 1.000 = 3,6 dm³.</li>
+              </ol>
+              <div class="ex-ans">Jawaban: 3,6 liter.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m-block">
+          <div class="m-head">
+            <h3>4. Statistika & Peluang</h3>
+            <span class="topic-tag">Baca syaratnya teliti</span>
+          </div>
+          <div class="m-body">
+            <p>Statistika menguji cara membaca ringkasan data (rata-rata, nilai tengah), sedangkan peluang menguji perbandingan kejadian yang diinginkan terhadap seluruh kemungkinan yang adil.</p>
+            <div class="m-cols">
+              <div class="m-sub">
+                <b>Step-by-step ngerjain</b>
+                <ul>
+                  <li>Untuk <b>median</b>, WAJIB urutkan data dari kecil ke besar dulu.</li>
+                  <li>Untuk <b>rata-rata gabungan</b>, pakai total nilai (rata-rata × banyak data), bukan merata-ratakan rata-ratanya.</li>
+                  <li>Untuk <b>peluang</b>, hitung n(A) dan n(S), lalu sederhanakan pecahannya.</li>
+                </ul>
+              </div>
+              <div class="m-sub">
+                <b>Rumus & bentuk wajib ingat</b>
+                <ul>
+                  <li>Mean = Jumlah data / Banyak data.</li>
+                  <li>P(A) = n(A) / n(S).</li>
+                  <li>Peluang komplemen: P(bukan A) = 1 - P(A).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="trap"><b>Jebakan umum:</b> Soal nanya <i>"bukan bola merah"</i>, tapi kamu malah menghitung peluang bola merahnya.</div>
+            <div class="example-box ex-toggle">
+              <div class="ex-q">Contoh Soal: Rata-rata 8 siswa adalah 75. Setelah 2 siswa susulan masuk, rata-rata jadi 77. Berapa jumlah nilai 2 siswa itu?</div>
+              <ol>
+                <li>Hitung total nilai awal: 8 × 75 = 600.</li>
+                <li>Hitung total nilai akhir (10 siswa): 10 × 77 = 770.</li>
+                <li>Selisihnya adalah jumlah nilai 2 siswa: 770 - 600 = 170.</li>
+              </ol>
+              <div class="ex-ans">Jawaban: 170.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="soalSection" style="display:none;">
+      <div class="card">
+        <div class="toolbar">
+          <div>
+            <h2 style="margin:0;">30 Soal Latihan TKA</h2>
+            <p class="muted" id="filterInfo">Menampilkan 30 soal</p>
+          </div>
+          <div class="chips" id="chips">
+            <button class="chip active" data-topic="ALL" type="button">Semua</button>
+            <button class="chip" data-topic="Bilangan" type="button">Bilangan</button>
+            <button class="chip" data-topic="Aljabar" type="button">Aljabar</button>
+            <button class="chip" data-topic="Geometri" type="button">Geometri</button>
+            <button class="chip" data-topic="Data & Peluang" type="button">Data & Peluang</button>
+          </div>
+        </div>
+      </div>
+      <div id="quizList"></div>
+    </section>
+
+    <div class="card" style="display:none;">
+      <div class="badge" style="background: rgba(34,197,94,0.18); color:#86efac;">KONSULTASI & PAKET TAMBAHAN</div>
+      <h2 style="margin:0 0 6px;">Butuh pembahasan step-by-step atau paket mapel lain?</h2>
+      <p class="muted">Chat langsung ke WhatsApp pembuat try-out untuk request kisi-kisi, kunci jawaban cetak, atau mapel tambahan.</p>
+      <a class="wa-btn" id="waLink" href="#" target="_blank" rel="noopener">Chat WA (0859-2036-2295)</a>
+    </div>
+  </div>
+
+  <script>
+    const WA_NUMBER = "6285920362295";
+    const STORAGE_KEY = "quincytka_tka_mtk_2027_full30_v4";
+    const AUTH_KEY = "quincytka_mtk_auth_v1";
+
+    // Ganti / tambah kode unik pembeli di sini sebelum commit ke GitHub
+    const VALID_CODES = new Set([
+      "MTK-8F2K9A",
+      "MTK-3P9L4X",
+      "MTK-7M2Q8R",
+      "MTK-5CLK3U",
+      "MTK-AH4PV6",
+      "MTK-L6CAQG",
+      "MTK-XG7ZLR",
+      "MTK-L5Z3GD",
+      "MTK-93S27B",
+      "MTK-7MZ9CV",
+      "MTK-QMY3F9",
+      "MTK-SM2P8L",
+      "MTK-YNHTX7",
+      "MTK-VMPMJD",
+      "MTK-Z93UFX",
+      "MTK-G2MYRV",
+      "MTK-NE8XQA",
+      "MTK-5KNLZC",
+      "MTK-UQS352",
+      "MTK-PHAEQ7",
+      "MTK-L8L4K9",
+      "MTK-G8W9GP",
+      "MTK-SJG77Z",
+      "MTK-UVGLSU",
+      "MTK-8D6Y9D",
+      "MTK-84XCJ5",
+      "MTK-782M63",
+      "MTK-5ZHRYJ",
+      "MTK-JC98HN",
+      "MTK-KFFFPE",
+      "MTK-CNLYP6",
+      "MTK-J84K77",
+      "MTK-T2ZZZ6",
+      "MTK-JAXZJ2",
+      "MTK-W3BHZE",
+      "MTK-NVUZEA",
+      "MTK-P6MYFV",
+      "MTK-CWQKXU",
+      "MTK-SQ269T",
+      "MTK-8QGQCY",
+      "MTK-RQUTD2",
+      "MTK-AQRTRA",
+      "MTK-MDSEHP",
+      "MTK-MPJV9M",
+      "MTK-HTASYH",
+      "MTK-TJNHTS",
+      "MTK-DJHKHV",
+      "MTK-QSFUVA",
+      "MTK-68GKNL",
+      "MTK-4M5VTC",
+      "MTK-98P4GE",
+      "MTK-C6VASG",
+      "MTK-8D6SGJ"
+    ]);
+
+    const QUESTIONS = [
+      { id: 1, topic: "Bilangan", q: "Hasil dari -18 + 24 : (-3) × 2 adalah...", opts: ["-34", "-2", "2", "14"], ans: 0, steps: ["Pisahkan bagian pembagian/perkalian dulu: 24 : (-3) × 2.", "Hitung 24 : (-3) = -8 (positif dibagi negatif hasilnya negatif).", "Kalikan hasilnya dengan 2: -8 × 2 = -16.", "Terakhir jumlahkan dengan -18: -18 + (-16) = -34."], materi: "Urutan operasi (PEMDAS): selesaikan × dan : dari kiri ke kanan sebelum + dan -." },
+      { id: 2, topic: "Bilangan", q: "Nilai dari (3/4 + 2/5) - 1/2 adalah...", opts: ["13/20", "17/20", "9/10", "3/5"], ans: 0, steps: ["Cari KPK dari penyebut 4, 5, dan 2 → KPK-nya adalah 20.", "Ubah tiap pecahan ke penyebut 20: 3/4 = 15/20, 2/5 = 8/20, 1/2 = 10/20.", "Hitung dalam kurung: 15/20 + 8/20 = 23/20.", "Kurangi dengan 10/20: 23/20 - 10/20 = 13/20."], materi: "Penjumlahan dan pengurangan pecahan wajib menyamakan penyebut terlebih dahulu." },
+      { id: 3, topic: "Bilangan", q: "Sebuah peta berskala 1 : 250.000. Jarak dua kota pada peta 6 cm. Jarak sebenarnya adalah...", opts: ["1,5 km", "15 km", "150 km", "1.500 km"], ans: 1, steps: ["Ingat rumus: Jarak sebenarnya = Jarak peta × penyebut skala.", "Kalikan: 6 cm × 250.000 = 1.500.000 cm.", "Ubah cm ke km (naik 5 tangga, bagi 100.000): 1.500.000 : 100.000 = 15 km."], materi: "Skala 1 : n berarti 1 satuan di peta setara n satuan asli; selalu konversi satuan di akhir." },
+      { id: 4, topic: "Bilangan", q: "Harga baju Rp120.000 mendapat diskon 25%. Harga yang harus dibayar adalah...", opts: ["Rp30.000", "Rp85.000", "Rp90.000", "Rp95.000"], ans: 2, steps: ["Hitung besar potongan diskon: 25% × Rp120.000 = (25/100) × 120.000 = Rp30.000.", "Kurangi harga awal dengan diskon: Rp120.000 - Rp30.000 = Rp90.000."], materi: "Aritmetika sosial: Rp30.000 itu besar diskonnya, bukan harga akhir yang dibayar." },
+      { id: 5, topic: "Bilangan", q: "Bentuk baku (notasi ilmiah) dari 0,000045 adalah...", opts: ["4,5 × 10⁻⁴", "4,5 × 10⁻⁵", "4,5 × 10⁵", "0,45 × 10⁻⁴"], ans: 1, steps: ["Geser koma ke kanan sampai berada di antara 4 dan 5 → dapat angka 4,5.", "Hitung berapa langkah koma bergeser: 1, 2, 3, 4, 5 langkah ke kanan.", "Karena digeser ke kanan (angka awal < 1), pangkatnya negatif: 4,5 × 10⁻⁵."], materi: "Notasi ilmiah ditulis a × 10ⁿ dengan 1 ≤ a < 10." },
+      { id: 6, topic: "Bilangan", q: "Pekerjaan selesai dalam 12 hari oleh 8 pekerja. Jika ingin selesai dalam 6 hari, banyak pekerja tambahan yang dibutuhkan adalah...", opts: ["4 orang", "8 orang", "12 orang", "16 orang"], ans: 1, steps: ["Cek jenis perbandingan: waktu dipotong setengah (12 → 6 hari), berarti butuh lebih banyak pekerja (berbalik nilai).", "Gunakan perkalian tetap: 12 × 8 = 6 × p → 96 = 6p → p = 16 pekerja total.", "Kurangi dengan pekerja yang sudah ada: 16 - 8 = 8 orang tambahan."], materi: "Perbandingan berbalik nilai pakai rumus x₁·y₁ = x₂·y₂, lalu baca apakah ditanya total atau tambahan." },
+      { id: 7, topic: "Bilangan", q: "Hasil dari 2³ × 2⁻⁵ : 2⁻¹ adalah...", opts: ["1/4", "1/2", "2", "4"], ans: 1, steps: ["Karena basisnya sama (2), gabungkan pangkatnya: perkalian ditambah, pembagian dikurang.", "Hitung pangkatnya: 3 + (-5) - (-1) = 3 - 5 + 1 = -1.", "Ubah pangkat negatif menjadi pecahan: 2⁻¹ = 1/2."], materi: "Sifat eksponen: a⁻ⁿ = 1/aⁿ dan mengurang bilangan negatif sama dengan menambah." },
+      { id: 8, topic: "Bilangan", q: "Budi menabung Rp500.000 dengan bunga tunggal 6% per tahun. Total tabungan Budi setelah 8 bulan adalah...", opts: ["Rp520.000", "Rp524.000", "Rp530.000", "Rp536.000"], ans: 0, steps: ["Ubah waktu ke tahun: 8 bulan = 8/12 tahun = 2/3 tahun.", "Hitung bunga: (2/3) × (6/100) × 500.000 = (2/3) × 30.000 = Rp20.000.", "Tambahkan ke modal awal: Rp500.000 + Rp20.000 = Rp520.000."], materi: "Bunga tunggal = (bulan/12) × %bunga × modal; total tabungan = modal + bunga." },
+      { id: 9, topic: "Aljabar", q: "Bentuk sederhana dari 3(2x - 4) - 2(x - 5) adalah...", opts: ["4x - 2", "4x - 22", "8x - 2", "4x + 2"], ans: 0, steps: ["Uraikan kurung pertama: 3 × 2x - 3 × 4 = 6x - 12.", "Uraikan kurung kedua (hati-hati minus di depan): -2 × x + (-2)(-5) = -2x + 10.", "Kelompokkan suku sejenis: (6x - 2x) + (-12 + 10) = 4x - 2."], materi: "Perkalian negatif dengan negatif menghasilkan positif: -2 × (-5) = +10." },
+      { id: 10, topic: "Aljabar", q: "Jika 4x - 7 = 2x + 11, maka nilai x + 5 adalah...", opts: ["9", "11", "14", "16"], ans: 2, steps: ["Pindahkan 2x ke kiri dan -7 ke kanan: 4x - 2x = 11 + 7.", "Sederhanakan: 2x = 18 → x = 9.", "Substitusikan ke yang ditanya: x + 5 = 9 + 5 = 14."], materi: "Selesaikan persamaan untuk mencari x dulu, lalu cek apakah soal meminta x saja atau ekspresi lain." },
+      { id: 11, topic: "Aljabar", q: "Himpunan penyelesaian dari 3 - 2x ≥ 11 adalah...", opts: ["x ≥ -4", "x ≤ -4", "x ≥ 4", "x ≤ 4"], ans: 1, steps: ["Kurangkan 3 di kedua sisi: -2x ≥ 11 - 3 → -2x ≥ 8.", "Bagi kedua sisi dengan -2. Karena membagi bilangan negatif, tanda dibalik (≥ jadi ≤).", "Hasilnya: x ≤ -4."], materi: "Pertidaksamaan linear: kali/bagi dengan bilangan negatif selalu membalik arah tanda." },
+      { id: 12, topic: "Aljabar", q: "Jika x + y = 10 dan x - y = 4, maka nilai xy adalah...", opts: ["14", "21", "24", "28"], ans: 1, steps: ["Jumlahkan kedua persamaan untuk mengeliminasi y: (x + y) + (x - y) = 10 + 4 → 2x = 14 → x = 7.", "Substitusikan x = 7 ke x + y = 10 → 7 + y = 10 → y = 3.", "Hitung xy: 7 × 3 = 21."], materi: "SPLDV: eliminasi salah satu variabel dulu, lalu cari variabel lainnya sebelum menghitung nilai akhir." },
+      { id: 13, topic: "Aljabar", q: "Gradien garis yang melalui titik (2, 3) dan (6, 11) adalah...", opts: ["1/2", "2", "3", "4"], ans: 1, steps: ["Gunakan rumus gradien: m = (y₂ - y₁) / (x₂ - x₁).", "Masukkan koordinat: m = (11 - 3) / (6 - 2) = 8 / 4 = 2."], materi: "Gradien mengukur kemiringan garis: selisih vertikal (Δy) dibagi selisih horizontal (Δx)." },
+      { id: 14, topic: "Aljabar", q: "Diketahui f(x) = 3x - 4. Jika f(a) = 11, nilai a adalah...", opts: ["3", "4", "5", "7"], ans: 2, steps: ["Ganti x dengan a pada fungsi: f(a) = 3a - 4.", "Samakan dengan 11: 3a - 4 = 11.", "Tambah 4 lalu bagi 3: 3a = 15 → a = 5."], materi: "Nilai fungsi: masukkan input ke rumus lalu selesaikan persamaan sederhananya." },
+      { id: 15, topic: "Aljabar", q: "Faktorisasi dari x² - 5x - 14 adalah...", opts: ["(x - 7)(x + 2)", "(x + 7)(x - 2)", "(x - 14)(x + 1)", "(x - 7)(x - 2)"], ans: 0, steps: ["Cari dua bilangan p dan q yang jika dikalikan = -14 dan dijumlahkan = -5.", "Pasangan yang memenuhi adalah -7 dan +2 (karena -7 × 2 = -14 dan -7 + 2 = -5).", "Tulis sebagai (x - 7)(x + 2)."], materi: "Pemfaktoran bentuk kuadrat x² + bx + c: cek tanda hasil kali dan jumlahnya." },
+      { id: 16, topic: "Aljabar", q: "Tarif taksi = Rp10.000 (buka pintu) + Rp4.000/km. Jika jarak 7,5 km, ongkosnya adalah...", opts: ["Rp30.000", "Rp38.000", "Rp40.000", "Rp42.000"], ans: 2, steps: ["Hitung biaya per km: 7,5 × Rp4.000 = Rp30.000.", "Tambahkan biaya tetap buka pintu: Rp10.000 + Rp30.000 = Rp40.000."], materi: "Model fungsi linear f(x) = b + ax: biaya tetap tidak dikalikan jarak." },
+      { id: 17, topic: "Geometri", q: "Besar pelurus dari sudut 68° adalah...", opts: ["22°", "112°", "122°", "292°"], ans: 1, steps: ["Ingat sifat: dua sudut saling berpelurus jumlahnya 180°.", "Kurangkan: 180° - 68° = 112°."], materi: "Berpelurus = 180°; berpenyiku = 90°." },
+      { id: 18, topic: "Geometri", q: "Segitiga siku-siku memiliki panjang sisi siku-siku 9 cm dan 12 cm. Panjang sisi miringnya adalah...", opts: ["13 cm", "15 cm", "17 cm", "21 cm"], ans: 1, steps: ["Gunakan Teorema Pythagoras: c² = a² + b².", "Hitung: c² = 9² + 12² = 81 + 144 = 225.", "Akar kuadratkan: c = √225 = 15 cm."], materi: "Tripel Pythagoras umum: (3, 4, 5) dikalikan 3 menjadi (9, 12, 15)." },
+      { id: 19, topic: "Geometri", q: "Keliling taman berbentuk lingkaran berdiameter 28 m (π = 22/7) adalah...", opts: ["44 m", "88 m", "154 m", "616 m"], ans: 1, steps: ["Gunakan rumus keliling lingkaran: K = π × d.", "Substitusikan: K = (22/7) × 28 = 22 × 4 = 88 m."], materi: "Keliling pakai π·d (atau 2πr); luas pakai π·r²." },
+      { id: 20, topic: "Geometri", q: "Luas trapesium dengan sisi sejajar 10 cm dan 16 cm serta tinggi 8 cm adalah...", opts: ["84 cm²", "104 cm²", "128 cm²", "208 cm²"], ans: 1, steps: ["Gunakan rumus luas trapesium: L = ½ × (a + b) × t.", "Jumlahkan sisi sejajar: 10 + 16 = 26 cm.", "Hitung: ½ × 26 × 8 = 13 × 8 = 104 cm²."], materi: "Sisi sejajar selalu dijumlahkan dulu sebelum dikalikan tinggi dan dibagi 2." },
+      { id: 21, topic: "Geometri", q: "Volume balok berukuran 20 cm × 15 cm × 12 cm dalam satuan liter adalah...", opts: ["0,36 L", "3,6 L", "36 L", "360 L"], ans: 1, steps: ["Hitung volume dalam cm³: 20 × 15 × 12 = 3.600 cm³.", "Ingat konversi: 1 liter = 1 dm³ = 1.000 cm³.", "Bagi 1.000: 3.600 : 1.000 = 3,6 liter."], materi: "Konversi volume: cm³ ke dm³ (liter) dibagi 1.000." },
+      { id: 22, topic: "Geometri", q: "Luas permukaan kubus dengan panjang rusuk 7 cm adalah...", opts: ["49 cm²", "196 cm²", "294 cm²", "343 cm²"], ans: 2, steps: ["Kubus memiliki 6 sisi persegi yang identik.", "Hitung luas satu sisi: s² = 7² = 49 cm².", "Kalikan 6 sisi: Lp = 6 × 49 = 294 cm²."], materi: "Luas permukaan kubus = 6s², sedangkan volume kubus = s³." },
+      { id: 23, topic: "Geometri", q: "Sebuah tabung berjari-jari 7 cm dan tinggi 10 cm (π = 22/7). Volumenya adalah...", opts: ["770 cm³", "1.540 cm³", "2.200 cm³", "4.400 cm³"], ans: 1, steps: ["Gunakan rumus volume tabung: V = π × r² × t.", "Hitung r²: 7² = 49.", "Kalikan: (22/7) × 49 × 10 = 22 × 7 × 10 = 1.540 cm³."], materi: "Volume prisma/tabung = Luas alas × tinggi." },
+      { id: 24, topic: "Geometri", q: "Dua persegi panjang sebangun. Ukuran pertama 6 cm × 9 cm. Jika lebar persegi panjang kedua 12 cm, panjangnya adalah...", opts: ["15 cm", "16 cm", "18 cm", "21 cm"], ans: 2, steps: ["Cari faktor skala dari lebar: 12 / 6 = 2.", "Kalikan panjang awal dengan faktor skala yang sama: 9 × 2 = 18 cm."], materi: "Bangun sebangun memiliki perbandingan sisi-sisi bersesuaian yang sama." },
+      { id: 25, topic: "Data & Peluang", q: "Rata-rata dari data 6, 8, 7, 9, 10 adalah...", opts: ["7,5", "8", "8,5", "9"], ans: 1, steps: ["Jumlahkan semua data: 6 + 8 + 7 + 9 + 10 = 40.", "Hitung banyak data: n = 5.", "Bagi: 40 / 5 = 8."], materi: "Mean (rata-rata) = jumlah seluruh nilai / banyak data." },
+      { id: 26, topic: "Data & Peluang", q: "Median dari data terurut: 4, 5, 6, 7, 8, 9, 10, 12 adalah...", opts: ["7", "7,5", "8", "8,5"], ans: 1, steps: ["Pastikan data sudah terurut (ada 8 datum, genap).", "Ambil dua nilai di tengah: datum ke-4 (7) dan datum ke-5 (8).", "Rata-ratakan keduanya: (7 + 8) / 2 = 7,5."], materi: "Median adalah nilai tengah setelah data diurutkan; jika genap, rata-ratakan dua angka tengah." },
+      { id: 27, topic: "Data & Peluang", q: "Rata-rata 8 siswa adalah 75. Setelah 2 siswa ikut susulan, rata-rata jadi 77. Jumlah nilai 2 siswa tersebut adalah...", opts: ["150", "154", "170", "180"], ans: 2, steps: ["Hitung total nilai awal (8 siswa): 8 × 75 = 600.", "Hitung total nilai akhir (10 siswa): 10 × 77 = 770.", "Kurangi untuk dapat jumlah nilai 2 siswa: 770 - 600 = 170."], materi: "Rata-rata gabungan selalu dihitung lewat total nilai, bukan merata-ratakan rata-ratanya." },
+      { id: 28, topic: "Data & Peluang", q: "Sebuah dadu dilempar sekali. Peluang muncul mata dadu bilangan prima adalah...", opts: ["1/6", "1/3", "1/2", "2/3"], ans: 2, steps: ["Tentukan ruang sampel dadu: {1, 2, 3, 4, 5, 6} → n(S) = 6.", "Tentukan kejadian bilangan prima: {2, 3, 5} → n(A) = 3 (ingat: 1 bukan prima).", "Hitung peluang: P(A) = 3/6 = 1/2."], materi: "P(A) = n(A)/n(S); angka 1 bukan bilangan prima." },
+      { id: 29, topic: "Data & Peluang", q: "Dalam kotak ada 5 bola merah, 3 biru, dan 2 kuning. Peluang terambil bukan bola merah adalah...", opts: ["1/5", "1/2", "3/5", "7/10"], ans: 1, steps: ["Hitung total bola: 5 + 3 + 2 = 10.", "Hitung bola bukan merah (biru + kuning): 3 + 2 = 5.", "Hitung peluang: 5/10 = 1/2."], materi: "Bisa juga pakai komplemen: 1 - (5/10) = 5/10 = 1/2." },
+      { id: 30, topic: "Data & Peluang", q: "Dua koin dilempar bersamaan. Peluang muncul paling sedikit satu gambar adalah...", opts: ["1/4", "1/2", "3/4", "1"], ans: 2, steps: ["Daftar ruang sampel 2 koin: (A,A), (A,G), (G,A), (G,G) → n(S) = 4.", "Hitung kejadian paling sedikit 1 gambar: (A,G), (G,A), (G,G) → n(A) = 3.", "Hitung peluang: P(A) = 3/4."], materi: "'Paling sedikit 1' berarti ≥ 1; cara cepatnya 1 - P(0 gambar) = 1 - 1/4 = 3/4." }
+    ];
+
+    let state = {};
+    try { state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch { state = {}; }
+    let activeTopic = "ALL";
+    let activeView = "all";
+    let examplesVisible = true;
+
+    const gateEl = document.getElementById("accessGate");
+    const appSections = [...document.querySelectorAll(".wrap > :not(#accessGate)")];
+    const codeInput = document.getElementById("codeInput");
+    const unlockBtn = document.getElementById("unlockBtn");
+    const gateErr = document.getElementById("gateErr");
+
+    const quizListEl = document.getElementById("quizList");
+    const filterInfoEl = document.getElementById("filterInfo");
+    const waLinkEl = document.getElementById("waLink");
+
+    function normalizeCode(raw) {
+      const clean = (raw || "").trim().toUpperCase();
+      if (!clean) return "";
+      return clean.startsWith("MTK-") ? clean : "MTK-" + clean;
+    }
+
+    function setLocked(locked) {
+      gateEl.style.display = locked ? "block" : "none";
+      appSections.forEach(el => {
+        el.style.display = locked ? "none" : "";
+      });
+      if (!locked) applyView();
+    }
+
+    function checkSavedAuth() {
+      try {
+        const saved = normalizeCode(localStorage.getItem(AUTH_KEY) || "");
+        return VALID_CODES.has(saved);
+      } catch {
+        return false;
+      }
+    }
+
+    function save() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+    }
+
+    function updateStats() {
+      const answered = QUESTIONS.filter(q => typeof state[q.id] === "number").length;
+      const correct = QUESTIONS.filter(q => state[q.id] === q.ans).length;
+      const score = Math.round((correct / QUESTIONS.length) * 100);
+      document.getElementById("statAnswered").textContent = `${answered} / ${QUESTIONS.length}`;
+      document.getElementById("statCorrect").textContent = String(correct);
+      document.getElementById("statScore").textContent = `${score}%`;
+
+      const msg = encodeURIComponent(
+        `Halo, saya sudah latihan TKA MTK 2027 (progres ${answered}/30, benar ${correct}). Mau tanya pembahasan/paket lanjutannya.`
+      );
+      waLinkEl.href = `https://wa.me/${WA_NUMBER}?text=${msg}`;
+    }
+
+    function renderQuiz() {
+      const list = activeTopic === "ALL" ? QUESTIONS : QUESTIONS.filter(q => q.topic === activeTopic);
+      filterInfoEl.textContent = `Menampilkan ${list.length} soal (${activeTopic === "ALL" ? "semua topik" : activeTopic})`;
+      quizListEl.innerHTML = "";
+
+      list.forEach(item => {
+        const picked = state[item.id];
+        const hasPicked = typeof picked === "number";
+
+        const card = document.createElement("div");
+        card.className = "card";
+
+        const meta = document.createElement("div");
+        meta.className = "q-meta";
+        meta.innerHTML = `<span>Soal #${item.id}</span><span class="topic-tag">${item.topic}</span>`;
+        card.appendChild(meta);
+
+        const qEl = document.createElement("p");
+        qEl.className = "q-title";
+        qEl.textContent = item.q;
+        card.appendChild(qEl);
+
+        const optsEl = document.createElement("div");
+        optsEl.className = "opts";
+
+        item.opts.forEach((optText, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "opt";
+          if (hasPicked && idx === picked) {
+            btn.classList.add(idx === item.ans ? "picked-ok" : "picked-bad");
+          }
+          const letter = String.fromCharCode(65 + idx);
+          btn.textContent = `${letter}. ${optText}`;
+          btn.addEventListener("click", () => {
+            state[item.id] = idx;
+            save();
+            updateStats();
+            renderQuiz();
+          });
+          optsEl.appendChild(btn);
+        });
+
+        card.appendChild(optsEl);
+
+        const exp = document.createElement("div");
+        exp.className = "explain" + (hasPicked ? " show" : "");
+        if (hasPicked) {
+          const ok = picked === item.ans;
+          const ansLetter = String.fromCharCode(65 + item.ans);
+          const pickedLetter = String.fromCharCode(65 + picked);
+          const stepsHtml = item.steps.map(s => `<li>${s}</li>`).join("");
+          exp.innerHTML = `
+            <div class="head">
+              <span class="${ok ? "ok" : "bad"}">${ok ? "Benar!" : `Kurang tepat (kamu pilih ${pickedLetter}).`}</span>
+              Jawaban yang benar: <b>${ansLetter}</b>.
+            </div>
+            <ol>${stepsHtml}</ol>
+            <div class="materi-note"><b>Catatan materi:</b> ${item.materi}</div>
+          `;
+        }
+        card.appendChild(exp);
+
+        quizListEl.appendChild(card);
+      });
+    }
+
+    function applyView() {
+      const m = document.getElementById("materiSection");
+      const s = document.getElementById("soalSection");
+      m.classList.toggle("hidden", activeView === "soal");
+      s.classList.toggle("hidden", activeView === "materi");
+      document.querySelectorAll(".tab[data-view]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.view === activeView);
+      });
+    }
+
+    function tryUnlock() {
+      const val = normalizeCode(codeInput.value);
+      if (VALID_CODES.has(val)) {
+        try { localStorage.setItem(AUTH_KEY, val); } catch {}
+        gateErr.style.display = "none";
+        setLocked(false);
+      } else {
+        gateErr.textContent = "Kode tidak valid atau sudah dicabut.";
+        gateErr.style.display = "block";
+      }
+    }
+
+    unlockBtn.addEventListener("click", tryUnlock);
+    codeInput.addEventListener("keydown", e => {
+      if (e.key === "Enter") tryUnlock();
+    });
+
+    document.getElementById("toggleAllExBtn").addEventListener("click", () => {
+      examplesVisible = !examplesVisible;
+      document.querySelectorAll(".ex-toggle").forEach(el => el.classList.toggle("hidden", !examplesVisible));
+    });
+
+    document.querySelectorAll(".tab[data-view]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeView = btn.dataset.view;
+        applyView();
+      });
+    });
+
+    document.querySelectorAll(".chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        activeTopic = chip.dataset.topic;
+        document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c === chip));
+        renderQuiz();
+      });
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      state = {};
+      save();
+      updateStats();
+      renderQuiz();
+    });
+
+    updateStats();
+    renderQuiz();
+    setLocked(!checkSavedAuth());
+  </script>
+</body>
+</html>
